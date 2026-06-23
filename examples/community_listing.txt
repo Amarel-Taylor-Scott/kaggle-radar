@@ -1,0 +1,27 @@
+Цены на игристое вино
+Данный набор данных содержит информацию о продаваемом игристом вине (включая шампанское), включая различные характеристики Community · 3 Teams · 8d to go
+$1
+CUHK-X Competition Large Model Track
+Using Powerful Model to answer questions Community · 7 Teams · 3mo to go
+$10,000
+Scripture in New Frontiers
+Build Scripture natively into games, wearables, social platforms, and creator tools using YouVersion Platform and Gloo AI Studio APIs. Community · 0 Teams · 1mo to go
+$10,000
+KSE - Prozorro. Predict Auction Participation
+How many bidders will an auction attract? Ordinal prediction from announcement data. Community · 7 Teams · Invitation Only · 6d to go
+$500
+BenchFlow - Agent Skill Lift
+Evaluate AI agent skill effectiveness, capability, and safety using BenchFlow SkillsBench and Bench-Mix Community · 73 Teams · 2mo to go
+$20,000
+The FREUID Challenge 2026 - IJCAI-ECAI
+Detect next-generation identity document fraud across physical manipulations, GenAI-driven digital edits, and print-and-capture attacks. Community · 109 Teams · 21d to go
+$6,000
+Hyperspectral Object Tracking Challenge 2026
+Boost the research on hyperspectral object tracking. Community · 41 Teams · 3mo to go
+$3,526
+Battlesnake Blackout 2026
+Create a Snake AI and battle it out against other participants Community · 1 Team · 2mo to go
+$1,000
+DSCubed Kaggle Competition 2026 S1
+Sell or hold? Community · 45 Teams · Invitation Only · 1mo ago
+$900
