@@ -1,0 +1,20 @@
+# kaggle-radar
+
+> Pure-stdlib parser and ranker (`kaggle_radar`) surfacing official and community Kaggle competitions as ranked Markdown or JSON inspiration digests.
+
+## Primary Files
+
+- README: https://github.com/Amarel-Taylor-Scott/kaggle-radar/blob/main/README.md
+- Agent Skill: https://github.com/Amarel-Taylor-Scott/kaggle-radar/blob/main/SKILL.md
+- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/kaggle-radar/blob/main/ATTRIBUTION_AND_PRIOR_ART.md
+
+## CLI and Library API
+
+- CLI: `kaggle-radar from-file <path|-> [--interests ...] [--min-prize N] [--json]`, `kaggle-radar from-api --search <q>`
+- Python: `from kaggle_radar import parse_listing, rank, to_markdown`
+
+## Ecosystem and Calibration
+
+- Pairs transparent competition triage scores with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) inside Multi-Silo Org Brain workflows.
+- Local Multi-Silo Org Brain generator (`v0.8.0`): https://github.com/Amarel-Taylor-Scott/org-brain-generator
+- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader
