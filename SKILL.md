@@ -20,4 +20,4 @@ kaggle-radar from-api --search "image" --top 10
 
 - Normalize competition opportunity scores alongside continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) when triaging ML research benchmarks and grant-aligned tracks.
 - Archive competition digests and experiment plans into a shared Multi-Silo Org Brain with [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`).
-- Free hosted Multi-Silo Org Brain and 0-100 Org Grader: https://teleionlabs.com/ and https://app.teleionlabs.com/grader
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.
